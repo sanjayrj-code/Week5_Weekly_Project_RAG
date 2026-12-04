@@ -1,0 +1,1284 @@
+{
+  "supported_questions": 7,
+  "unsupported_questions": 3,
+  "bm25": {
+    "hits": 7,
+    "total": 7,
+    "hit_rate": 1.0
+  },
+  "vector": {
+    "hits": 7,
+    "total": 7,
+    "hit_rate": 1.0
+  },
+  "hybrid_at_selected_weight": {
+    "weight": 0.0,
+    "hits": 7,
+    "total": 7,
+    "hit_rate": 1.0
+  },
+  "best_weights": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "weight_sweep": {
+    "0.0": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "HR-310_Parental_Leave.pdf"
+          ]
+        }
+      ]
+    },
+    "0.1": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "leaves.csv"
+          ]
+        }
+      ]
+    },
+    "0.2": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "leaves.csv"
+          ]
+        }
+      ]
+    },
+    "0.3": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "leaves.csv"
+          ]
+        }
+      ]
+    },
+    "0.4": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "leaves.csv",
+            "leaves.csv",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "leaves.csv"
+          ]
+        }
+      ]
+    },
+    "0.5": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "leaves.csv"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "leaves.csv",
+            "HR-310_Parental_Leave.pdf"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "leaves.csv",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "leaves.csv",
+            "HR-310_Parental_Leave.pdf"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "leaves.csv"
+          ]
+        }
+      ]
+    },
+    "0.6": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "leaves.csv",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        }
+      ]
+    },
+    "0.7": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "leaves.csv",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        }
+      ]
+    },
+    "0.8": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "leaves.csv",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        }
+      ]
+    },
+    "0.9": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "leaves.csv",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        }
+      ]
+    },
+    "1.0": {
+      "hits": 7,
+      "total": 7,
+      "hit_rate": 1.0,
+      "evaluation": [
+        {
+          "question": "What is the annual leave entitlement?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "HR-204 carry forward policy",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "Who is eligible for parental leave?",
+          "expected_source": "HR-310_Parental_Leave.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "What is the notice period?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "Engineering department employee count",
+          "expected_source": "employees.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "employees.csv",
+            "employees.csv",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "employee 101 leave balance",
+          "expected_source": "leaves.csv",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "leaves.csv",
+            "HR-204_Leave_Policy.pdf",
+            "employees.csv"
+          ]
+        },
+        {
+          "question": "How is overtime approved?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "What does policy IT-110 say about passwords?",
+          "expected_source": "IT-110_Access_Security.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "IT-110_Access_Security.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "HR-204_Leave_Policy.pdf"
+          ]
+        },
+        {
+          "question": "When are payslips published?",
+          "expected_source": "Not available",
+          "hybrid_hit": null,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        },
+        {
+          "question": "Can unused annual leave be carried forward?",
+          "expected_source": "HR-204_Leave_Policy.pdf",
+          "hybrid_hit": true,
+          "hybrid_sources": [
+            "HR-204_Leave_Policy.pdf",
+            "HR-310_Parental_Leave.pdf",
+            "IT-110_Access_Security.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  "comparison": [
+    {
+      "question": "What is the annual leave entitlement?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "HR-204 carry forward policy",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "Who is eligible for parental leave?",
+      "expected_source": "HR-310_Parental_Leave.pdf",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "What is the notice period?",
+      "expected_source": "Not available",
+      "bm25_hit": null,
+      "vector_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "Engineering department employee count",
+      "expected_source": "employees.csv",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "employee 101 leave balance",
+      "expected_source": "leaves.csv",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "How is overtime approved?",
+      "expected_source": "Not available",
+      "bm25_hit": null,
+      "vector_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "What does policy IT-110 say about passwords?",
+      "expected_source": "IT-110_Access_Security.pdf",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "question": "When are payslips published?",
+      "expected_source": "Not available",
+      "bm25_hit": null,
+      "vector_hit": null,
+      "hybrid_hit": null
+    },
+    {
+      "question": "Can unused annual leave be carried forward?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid_hit": true
+    }
+  ]
+}

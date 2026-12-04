@@ -1,0 +1,11 @@
+Question,Expected source,BM25 hit (Y/N/N/A),Vector hit (Y/N/N/A),Hybrid hit (Y/N/N/A)
+What is the annual leave entitlement?,HR-204_Leave_Policy.pdf,Y,Y,Y
+HR-204 carry forward policy,HR-204_Leave_Policy.pdf,Y,Y,Y
+Who is eligible for parental leave?,HR-310_Parental_Leave.pdf,Y,Y,Y
+What is the notice period?,Not available,N/A,N/A,N/A
+Engineering department employee count,employees.csv,Y,Y,Y
+employee 101 leave balance,leaves.csv,Y,Y,Y
+How is overtime approved?,Not available,N/A,N/A,N/A
+What does policy IT-110 say about passwords?,IT-110_Access_Security.pdf,Y,Y,Y
+When are payslips published?,Not available,N/A,N/A,N/A
+Can unused annual leave be carried forward?,HR-204_Leave_Policy.pdf,Y,Y,Y
