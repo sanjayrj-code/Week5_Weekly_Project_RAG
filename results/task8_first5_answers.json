@@ -1,0 +1,67 @@
+[
+  {
+    "user_input": "How is annual leave entitlement determined?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+    ],
+    "response": "Annual leave entitlement is determined according to employees' grade and employment terms.",
+    "reference": "Employees receive annual leave according to their grade and employment terms.",
+    "source": "HR-204_Leave_Policy.pdf"
+  },
+  {
+    "user_input": "Can unused annual leave be carried forward?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+    ],
+    "response": "Yes, unused annual leave may be carried forward subject to manager approval and company limits.",
+    "reference": "Yes. Unused annual leave may be carried forward subject to manager approval and company limits.",
+    "source": "HR-204_Leave_Policy.pdf"
+  },
+  {
+    "user_input": "Where should employees submit leave requests?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026"
+    ],
+    "response": "Employees should submit leave requests through the HR portal before the planned absence.",
+    "reference": "Employees should submit leave requests through the HR portal.",
+    "source": "HR-204_Leave_Policy.pdf"
+  },
+  {
+    "user_input": "How can eligible employees request parental leave?",
+    "retrieved_contexts": [
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026"
+    ],
+    "response": "Eligible employees may request parental leave through the Human Resources department.",
+    "reference": "Eligible employees may request parental leave through the Human Resources department.",
+    "source": "HR-310_Parental_Leave.pdf"
+  },
+  {
+    "user_input": "Who reviews parental leave eligibility?",
+    "retrieved_contexts": [
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence."
+    ],
+    "response": "HR reviews eligibility and confirms the approved leave dates.",
+    "reference": "Human Resources reviews eligibility and confirms the approved leave dates.",
+    "source": "HR-310_Parental_Leave.pdf"
+  }
+]

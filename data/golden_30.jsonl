@@ -1,0 +1,30 @@
+{"question": "How is annual leave entitlement determined?", "ground_truth": "Employees receive annual leave according to their grade and employment terms.", "source": "HR-204_Leave_Policy.pdf", "page": 1}
+{"question": "Can unused annual leave be carried forward?", "ground_truth": "Yes. Unused annual leave may be carried forward subject to manager approval and company limits.", "source": "HR-204_Leave_Policy.pdf", "page": 1}
+{"question": "Where should employees submit leave requests?", "ground_truth": "Employees should submit leave requests through the HR portal.", "source": "HR-204_Leave_Policy.pdf", "page": 1}
+{"question": "How can eligible employees request parental leave?", "ground_truth": "Eligible employees may request parental leave through the Human Resources department.", "source": "HR-310_Parental_Leave.pdf", "page": 1}
+{"question": "Who reviews parental leave eligibility?", "ground_truth": "Human Resources reviews eligibility and confirms the approved leave dates.", "source": "HR-310_Parental_Leave.pdf", "page": 1}
+{"question": "When should employees notify their manager about parental leave?", "ground_truth": "Employees should notify their manager and HR as early as reasonably possible.", "source": "HR-310_Parental_Leave.pdf", "page": 1}
+{"question": "What should employees do if their account may be compromised?", "ground_truth": "Suspected account compromise must be reported to the IT support team promptly.", "source": "IT-110_Access_Security.pdf", "page": 1}
+{"question": "What password practices are required by IT-110?", "ground_truth": "Employees must use strong unique passwords and protect their account credentials.", "source": "IT-110_Access_Security.pdf", "page": 1}
+{"question": "How is access to company systems granted?", "ground_truth": "Access to company systems is granted according to job responsibilities.", "source": "IT-110_Access_Security.pdf", "page": 1}
+{"question": "Which team should receive reports of suspected account compromise?", "ground_truth": "The IT support team should be notified promptly.", "source": "IT-110_Access_Security.pdf", "page": 1}
+{"question": "Does the policy specify the exact number of annual leave days for every employee?", "ground_truth": "I don't know", "source": "unanswerable", "page": null}
+{"question": "What is the exact maximum number of annual leave days that can be carried forward?", "ground_truth": "I don't know", "source": "unanswerable", "page": null}
+{"question": "How many months of parental leave are granted to every employee?", "ground_truth": "I don't know", "source": "unanswerable", "page": null}
+{"question": "What is the minimum password length required by IT-110?", "ground_truth": "I don't know", "source": "unanswerable", "page": null}
+{"question": "What is the exact monetary penalty for violating the access security policy?", "ground_truth": "I don't know", "source": "unanswerable", "page": null}
+{"question": "What is the name of employee 101?", "ground_truth": "Asha", "source": "employees.csv", "page": null}
+{"question": "Which department does Ravi work in?", "ground_truth": "Ravi works in the HR department.", "source": "employees.csv", "page": null}
+{"question": "What is Meena's job role?", "ground_truth": "Meena is a QA Engineer.", "source": "employees.csv", "page": null}
+{"question": "How many employees are listed in Engineering in employees.csv?", "ground_truth": "There are 2 employees in Engineering: Asha and Meena.", "source": "employees.csv", "page": null}
+{"question": "What is employee 102's annual leave balance in 2026?", "ground_truth": "Employee 102 has an annual leave balance of 18 days in 2026.", "source": "leaves.csv", "page": null}
+{"question": "What is employee 103's annual leave balance in 2026?", "ground_truth": "Employee 103 has an annual leave balance of 8 days in 2026.", "source": "leaves.csv", "page": null}
+{"question": "What is employee 101's annual leave balance in 2026?", "ground_truth": "Employee 101 has an annual leave balance of 12 days in 2026.", "source": "leaves.csv", "page": null}
+{"question": "Which leave type is recorded for employee 102?", "ground_truth": "Annual leave is recorded for employee 102.", "source": "leaves.csv", "page": null}
+{"question": "How many employees are recorded in the enterprise database?", "ground_truth": "There are 3 employees in the employees table.", "source": "enterprise.db:employees", "page": null}
+{"question": "What is employee 101's leave balance in the enterprise database?", "ground_truth": "Employee 101 has a leave balance of 12.", "source": "enterprise.db:leaves", "page": null}
+{"question": "What is employee 103's leave balance in the enterprise database?", "ground_truth": "Employee 103 has a leave balance of 8.", "source": "enterprise.db:leaves", "page": null}
+{"question": "What is employee 101's net pay for November 2026?", "ground_truth": "Employee 101's net pay for November 2026 is 75000.", "source": "enterprise.db:payslips", "page": null}
+{"question": "What is employee 102's net pay for November 2026?", "ground_truth": "Employee 102's net pay for November 2026 is 62000.", "source": "enterprise.db:payslips", "page": null}
+{"question": "What is employee 103's net pay for November 2026?", "ground_truth": "Employee 103's net pay for November 2026 is 71000.", "source": "enterprise.db:payslips", "page": null}
+{"question": "How many employees belong to the HR department in the enterprise database?", "ground_truth": "There is 1 employee in the HR department.", "source": "enterprise.db:employees", "page": null}

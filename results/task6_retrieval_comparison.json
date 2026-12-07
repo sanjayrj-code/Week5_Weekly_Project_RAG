@@ -1,0 +1,371 @@
+{
+  "configuration": {
+    "retrieval": {
+      "use_bm25": true,
+      "use_vector": true,
+      "use_reranker": true,
+      "top_k": 20,
+      "final_top_k": 5,
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "bm25_weight": 0.5
+    },
+    "reranker": {
+      "model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+    }
+  },
+  "questions_tested": 5,
+  "reranker_off": [
+    {
+      "question": "What is the annual leave entitlement?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "reranker_enabled": false,
+      "retrieved_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "leaves.csv"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+        "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+        "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+        "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026"
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 37.95,
+      "reranking_latency_ms": 0.0,
+      "cache_used": false
+    },
+    {
+      "question": "HR-204 carry forward policy",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "reranker_enabled": false,
+      "retrieved_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "IT-110_Access_Security.pdf",
+        "employees.csv",
+        "leaves.csv"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+        "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+        "emp_id: 102 | name: Ravi | department: HR | role: HR Executive",
+        "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026"
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 19.64,
+      "reranking_latency_ms": 0.0,
+      "cache_used": false
+    },
+    {
+      "question": "Who is eligible for parental leave?",
+      "expected_source": "HR-310_Parental_Leave.pdf",
+      "reranker_enabled": false,
+      "retrieved_sources": [
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "employees.csv",
+        "IT-110_Access_Security.pdf"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "emp_id: 102 | name: Ravi | department: HR | role: HR Executive",
+        "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+        "emp_id: 101 | name: Asha | department: Engineering | role: Developer"
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 22.46,
+      "reranking_latency_ms": 0.0,
+      "cache_used": false
+    },
+    {
+      "question": "What does policy IT-110 say about passwords?",
+      "expected_source": "IT-110_Access_Security.pdf",
+      "reranker_enabled": false,
+      "retrieved_sources": [
+        "IT-110_Access_Security.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "employees.csv"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "emp_id: 102 | name: Ravi | department: HR | role: HR Executive",
+        "emp_id: 101 | name: Asha | department: Engineering | role: Developer"
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 17.64,
+      "reranking_latency_ms": 0.0,
+      "cache_used": false
+    },
+    {
+      "question": "Can unused annual leave be carried forward?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "reranker_enabled": false,
+      "retrieved_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "leaves.csv",
+        "IT-110_Access_Security.pdf"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+        "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+        "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+        "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly."
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 14.93,
+      "reranking_latency_ms": 0.0,
+      "cache_used": false
+    }
+  ],
+  "reranker_on": [
+    {
+      "question": "What is the annual leave entitlement?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "reranker_enabled": true,
+      "retrieved_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "HR-310_Parental_Leave.pdf"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+        "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+        "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 186.57,
+      "reranking_latency_ms": 168.29,
+      "cache_used": false
+    },
+    {
+      "question": "HR-204 carry forward policy",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "reranker_enabled": true,
+      "retrieved_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "IT-110_Access_Security.pdf",
+        "employees.csv",
+        "leaves.csv"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+        "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+        "emp_id: 102 | name: Ravi | department: HR | role: HR Executive",
+        "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026"
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 149.58,
+      "reranking_latency_ms": 135.1,
+      "cache_used": false
+    },
+    {
+      "question": "Who is eligible for parental leave?",
+      "expected_source": "HR-310_Parental_Leave.pdf",
+      "reranker_enabled": true,
+      "retrieved_sources": [
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+        "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+        "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026"
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 146.25,
+      "reranking_latency_ms": 130.89,
+      "cache_used": false
+    },
+    {
+      "question": "What does policy IT-110 say about passwords?",
+      "expected_source": "IT-110_Access_Security.pdf",
+      "reranker_enabled": true,
+      "retrieved_sources": [
+        "IT-110_Access_Security.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+        "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026"
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 141.45,
+      "reranking_latency_ms": 126.16,
+      "cache_used": false
+    },
+    {
+      "question": "Can unused annual leave be carried forward?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "reranker_enabled": true,
+      "retrieved_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "HR-310_Parental_Leave.pdf"
+      ],
+      "correct_source_found": true,
+      "contexts": [
+        "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+        "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+        "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+        "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+        "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+      ],
+      "answer_quality": "Pending manual review",
+      "retrieval_latency_ms": 158.47,
+      "reranking_latency_ms": 142.74,
+      "cache_used": false
+    }
+  ],
+  "comparison": [
+    {
+      "question": "What is the annual leave entitlement?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "without_reranker": {
+        "sources": [
+          "HR-204_Leave_Policy.pdf",
+          "HR-310_Parental_Leave.pdf",
+          "leaves.csv"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      },
+      "with_reranker": {
+        "sources": [
+          "HR-204_Leave_Policy.pdf",
+          "leaves.csv",
+          "HR-310_Parental_Leave.pdf"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      }
+    },
+    {
+      "question": "HR-204 carry forward policy",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "without_reranker": {
+        "sources": [
+          "HR-204_Leave_Policy.pdf",
+          "HR-310_Parental_Leave.pdf",
+          "IT-110_Access_Security.pdf",
+          "employees.csv",
+          "leaves.csv"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      },
+      "with_reranker": {
+        "sources": [
+          "HR-204_Leave_Policy.pdf",
+          "HR-310_Parental_Leave.pdf",
+          "IT-110_Access_Security.pdf",
+          "employees.csv",
+          "leaves.csv"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      }
+    },
+    {
+      "question": "Who is eligible for parental leave?",
+      "expected_source": "HR-310_Parental_Leave.pdf",
+      "without_reranker": {
+        "sources": [
+          "HR-310_Parental_Leave.pdf",
+          "HR-204_Leave_Policy.pdf",
+          "employees.csv",
+          "IT-110_Access_Security.pdf"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      },
+      "with_reranker": {
+        "sources": [
+          "HR-310_Parental_Leave.pdf",
+          "HR-204_Leave_Policy.pdf",
+          "leaves.csv"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      }
+    },
+    {
+      "question": "What does policy IT-110 say about passwords?",
+      "expected_source": "IT-110_Access_Security.pdf",
+      "without_reranker": {
+        "sources": [
+          "IT-110_Access_Security.pdf",
+          "HR-310_Parental_Leave.pdf",
+          "HR-204_Leave_Policy.pdf",
+          "employees.csv"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      },
+      "with_reranker": {
+        "sources": [
+          "IT-110_Access_Security.pdf",
+          "HR-310_Parental_Leave.pdf",
+          "HR-204_Leave_Policy.pdf",
+          "leaves.csv"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      }
+    },
+    {
+      "question": "Can unused annual leave be carried forward?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "without_reranker": {
+        "sources": [
+          "HR-204_Leave_Policy.pdf",
+          "HR-310_Parental_Leave.pdf",
+          "leaves.csv",
+          "IT-110_Access_Security.pdf"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      },
+      "with_reranker": {
+        "sources": [
+          "HR-204_Leave_Policy.pdf",
+          "leaves.csv",
+          "HR-310_Parental_Leave.pdf"
+        ],
+        "source_found": true,
+        "answer_quality": "Pending manual review"
+      }
+    }
+  ],
+  "manual_review_note": "Review retrieved contexts against each question. Assign Correct, Partly Correct or Wrong manually."
+}

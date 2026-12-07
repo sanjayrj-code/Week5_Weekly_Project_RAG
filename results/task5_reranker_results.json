@@ -1,0 +1,294 @@
+{
+  "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "retrieval_top_k": 20,
+  "final_top_k": 5,
+  "total_questions": 10,
+  "supported_questions": 7,
+  "before_average_rank": 1.0,
+  "after_average_rank": 1.0,
+  "before_top5_hits": 7,
+  "after_top5_hits": 7,
+  "average_reranking_latency_ms": 135.5,
+  "evaluation": [
+    {
+      "question": "What is the annual leave entitlement?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "rank_before": 1,
+      "rank_after": 1,
+      "found_before": true,
+      "found_after": true,
+      "reranking_latency_ms": 146.22,
+      "cache_used": false,
+      "before_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "leaves.csv",
+        "IT-110_Access_Security.pdf",
+        "employees.csv",
+        "employees.csv",
+        "employees.csv"
+      ],
+      "after_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "leaves.csv",
+        "HR-310_Parental_Leave.pdf"
+      ]
+    },
+    {
+      "question": "HR-204 carry forward policy",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "rank_before": 1,
+      "rank_after": 1,
+      "found_before": true,
+      "found_after": true,
+      "reranking_latency_ms": 144.36,
+      "cache_used": false,
+      "before_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "IT-110_Access_Security.pdf",
+        "employees.csv",
+        "leaves.csv",
+        "employees.csv",
+        "leaves.csv",
+        "employees.csv",
+        "leaves.csv"
+      ],
+      "after_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "IT-110_Access_Security.pdf",
+        "employees.csv",
+        "leaves.csv"
+      ]
+    },
+    {
+      "question": "Who is eligible for parental leave?",
+      "expected_source": "HR-310_Parental_Leave.pdf",
+      "rank_before": 1,
+      "rank_after": 1,
+      "found_before": true,
+      "found_after": true,
+      "reranking_latency_ms": 130.34,
+      "cache_used": false,
+      "before_sources": [
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "employees.csv",
+        "IT-110_Access_Security.pdf",
+        "employees.csv",
+        "leaves.csv",
+        "leaves.csv",
+        "employees.csv",
+        "leaves.csv"
+      ],
+      "after_sources": [
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "leaves.csv"
+      ]
+    },
+    {
+      "question": "What is the notice period?",
+      "expected_source": "Not available",
+      "rank_before": null,
+      "rank_after": null,
+      "found_before": false,
+      "found_after": false,
+      "reranking_latency_ms": 141.73,
+      "cache_used": false,
+      "before_sources": [
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "IT-110_Access_Security.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "employees.csv",
+        "employees.csv",
+        "employees.csv"
+      ],
+      "after_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "leaves.csv"
+      ]
+    },
+    {
+      "question": "Engineering department employee count",
+      "expected_source": "employees.csv",
+      "rank_before": 1,
+      "rank_after": 1,
+      "found_before": true,
+      "found_after": true,
+      "reranking_latency_ms": 140.35,
+      "cache_used": false,
+      "before_sources": [
+        "employees.csv",
+        "employees.csv",
+        "employees.csv",
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "HR-310_Parental_Leave.pdf",
+        "IT-110_Access_Security.pdf",
+        "leaves.csv",
+        "leaves.csv"
+      ],
+      "after_sources": [
+        "employees.csv",
+        "employees.csv",
+        "employees.csv",
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf"
+      ]
+    },
+    {
+      "question": "employee 101 leave balance",
+      "expected_source": "leaves.csv",
+      "rank_before": 1,
+      "rank_after": 1,
+      "found_before": true,
+      "found_after": true,
+      "reranking_latency_ms": 121.33,
+      "cache_used": false,
+      "before_sources": [
+        "leaves.csv",
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "employees.csv",
+        "IT-110_Access_Security.pdf",
+        "employees.csv",
+        "employees.csv"
+      ],
+      "after_sources": [
+        "leaves.csv",
+        "leaves.csv",
+        "leaves.csv",
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf"
+      ]
+    },
+    {
+      "question": "How is overtime approved?",
+      "expected_source": "Not available",
+      "rank_before": null,
+      "rank_after": null,
+      "found_before": false,
+      "found_after": false,
+      "reranking_latency_ms": 120.11,
+      "cache_used": false,
+      "before_sources": [
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "IT-110_Access_Security.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "employees.csv",
+        "employees.csv",
+        "leaves.csv",
+        "employees.csv"
+      ],
+      "after_sources": [
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "leaves.csv"
+      ]
+    },
+    {
+      "question": "What does policy IT-110 say about passwords?",
+      "expected_source": "IT-110_Access_Security.pdf",
+      "rank_before": 1,
+      "rank_after": 1,
+      "found_before": true,
+      "found_after": true,
+      "reranking_latency_ms": 140.53,
+      "cache_used": false,
+      "before_sources": [
+        "IT-110_Access_Security.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "employees.csv",
+        "employees.csv",
+        "leaves.csv",
+        "employees.csv",
+        "leaves.csv",
+        "leaves.csv"
+      ],
+      "after_sources": [
+        "IT-110_Access_Security.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "leaves.csv"
+      ]
+    },
+    {
+      "question": "When are payslips published?",
+      "expected_source": "Not available",
+      "rank_before": null,
+      "rank_after": null,
+      "found_before": false,
+      "found_after": false,
+      "reranking_latency_ms": 131.64,
+      "cache_used": false,
+      "before_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "leaves.csv",
+        "IT-110_Access_Security.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "employees.csv",
+        "employees.csv",
+        "employees.csv"
+      ],
+      "after_sources": [
+        "leaves.csv",
+        "leaves.csv",
+        "leaves.csv",
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf"
+      ]
+    },
+    {
+      "question": "Can unused annual leave be carried forward?",
+      "expected_source": "HR-204_Leave_Policy.pdf",
+      "rank_before": 1,
+      "rank_after": 1,
+      "found_before": true,
+      "found_after": true,
+      "reranking_latency_ms": 138.4,
+      "cache_used": false,
+      "before_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "HR-310_Parental_Leave.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "IT-110_Access_Security.pdf",
+        "leaves.csv",
+        "employees.csv",
+        "employees.csv",
+        "employees.csv"
+      ],
+      "after_sources": [
+        "HR-204_Leave_Policy.pdf",
+        "leaves.csv",
+        "leaves.csv",
+        "leaves.csv",
+        "HR-310_Parental_Leave.pdf"
+      ]
+    }
+  ]
+}

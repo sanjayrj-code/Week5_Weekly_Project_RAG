@@ -18,13 +18,16 @@ def file_hash(path):
             h.update(block)
     return h.hexdigest()
 
-def ingest():
+def ingest(chunk_size=700, chunk_overlap=100):
     started = time.perf_counter()
     previous = json.loads(HASH_FILE.read_text()) if HASH_FILE.exists() else {}
     current, pdf_docs, csv_docs = {}, [], []
     skipped = 0
 
-    splitter = RecursiveCharacterTextSplitter(chunk_size=700, chunk_overlap=100)
+    splitter = RecursiveCharacterTextSplitter(
+    chunk_size=chunk_size,
+    chunk_overlap=chunk_overlap
+)
     for path in sorted((DATA / "pdfs").glob("*.pdf")):
         digest = file_hash(path); current[str(path.relative_to(DATA))] = digest
         if previous.get(str(path.relative_to(DATA))) == digest:

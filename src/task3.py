@@ -44,7 +44,7 @@ def tokenize(text):
     return re.findall(r"\w+", text.lower())
 
 
-def build_indexes():
+def build_indexes(chunk_size=700, chunk_overlap=100):
     """Load all current files and build BM25 and vector indexes."""
 
     HASH_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -52,7 +52,10 @@ def build_indexes():
     # Rebuild all documents for retrieval evaluation.
     HASH_FILE.write_text("{}", encoding="utf-8")
 
-    docs = ingest()
+    docs = ingest(
+    chunk_size=chunk_size,
+    chunk_overlap=chunk_overlap
+)
 
     if not docs:
         raise RuntimeError("No documents found. Check data/pdfs and data/csv.")
