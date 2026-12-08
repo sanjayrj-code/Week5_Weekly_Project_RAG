@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is the exact maximum number of annual leave days that can be carried forward?",
+    "original_answer": "I don't know",
+    "improved_answer": "I don't know",
+    "reference": "I don't know",
+    "original_context_count": 5,
+    "improved_context_count": 5,
+    "retrieval_change": "Policy-aware reranking filter",
+    "generation_latency_seconds": 1.175
+  },
+  {
+    "question": "What is the name of employee 101?",
+    "original_answer": "Asha",
+    "improved_answer": "The name of employee 101 is Asha.",
+    "reference": "Asha",
+    "original_context_count": 1,
+    "improved_context_count": 1,
+    "retrieval_change": "Structured retrieval unchanged",
+    "generation_latency_seconds": 0.853
+  },
+  {
+    "question": "Does the policy specify the exact number of annual leave days for every employee?",
+    "original_answer": "I don't know",
+    "improved_answer": "I don't know",
+    "reference": "I don't know",
+    "original_context_count": 5,
+    "improved_context_count": 5,
+    "retrieval_change": "Policy-aware reranking filter",
+    "generation_latency_seconds": 0.812
+  },
+  {
+    "question": "How many employees belong to the HR department in the enterprise database?",
+    "original_answer": "1",
+    "improved_answer": "There are 1 employee in the HR department. This is based on the entry for Ravi (emp_id 102).",
+    "reference": "There is 1 employee in the HR department.",
+    "original_context_count": 1,
+    "improved_context_count": 1,
+    "retrieval_change": "Structured retrieval unchanged",
+    "generation_latency_seconds": 1.159
+  },
+  {
+    "question": "How many months of parental leave are granted to every employee?",
+    "original_answer": "I don't know",
+    "improved_answer": "I don't know",
+    "reference": "I don't know",
+    "original_context_count": 5,
+    "improved_context_count": 5,
+    "retrieval_change": "Policy-aware reranking filter",
+    "generation_latency_seconds": 0.555
+  },
+  {
+    "question": "Which leave type is recorded for employee 102?",
+    "original_answer": "Annual",
+    "improved_answer": "The leave type recorded for employee 102 is Annual.",
+    "reference": "Annual leave is recorded for employee 102.",
+    "original_context_count": 1,
+    "improved_context_count": 1,
+    "retrieval_change": "Structured retrieval unchanged",
+    "generation_latency_seconds": 0.73
+  },
+  {
+    "question": "Can unused annual leave be carried forward?",
+    "original_answer": "Yes, unused annual leave may be carried forward subject to manager approval and company limits.",
+    "improved_answer": "Yes, unused annual leave may be carried forward subject to manager approval and company limits.",
+    "reference": "Yes. Unused annual leave may be carried forward subject to manager approval and company limits.",
+    "original_context_count": 5,
+    "improved_context_count": 5,
+    "retrieval_change": "Policy-aware reranking filter",
+    "generation_latency_seconds": 0.836
+  },
+  {
+    "question": "Who reviews parental leave eligibility?",
+    "original_answer": "HR reviews eligibility and confirms the approved leave dates.",
+    "improved_answer": "HR reviews parental leave eligibility.",
+    "reference": "Human Resources reviews eligibility and confirms the approved leave dates.",
+    "original_context_count": 5,
+    "improved_context_count": 5,
+    "retrieval_change": "Policy-aware reranking filter",
+    "generation_latency_seconds": 0.901
+  }
+]

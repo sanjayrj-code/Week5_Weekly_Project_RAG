@@ -1,0 +1,27 @@
+{
+  "name": "C",
+  "description": "Hybrid search with cross-encoder reranking",
+  "chunk_size": 700,
+  "chunk_overlap": 100,
+  "retrieval": "hybrid",
+  "bm25_weight": 0.5,
+  "reranker": true,
+  "questions_evaluated": 30,
+  "metrics": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7896203924244763,
+    "context_precision_with_reference": 0.9999999999,
+    "context_recall": 0.8
+  },
+  "average_question_seconds": 1.1694166666666668,
+  "total_generation_seconds": 35.0825,
+  "ragas_evaluation_seconds": 130.85157599998638,
+  "generation_prompt_tokens": 7864,
+  "generation_completion_tokens": 307,
+  "generation_total_tokens": 8171,
+  "generation_api_cost_usd": 0.0013638,
+  "answers_file": "variant_C_answers.json",
+  "timings_file": "variant_C_timings.json",
+  "metrics_file": "variant_C_metrics.csv",
+  "run_number": 2
+}

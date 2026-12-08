@@ -1,0 +1,9 @@
+question,original_answer,improved_answer,reference,original_context_count,improved_context_count,retrieval_change,generation_latency_seconds
+What is the exact maximum number of annual leave days that can be carried forward?,I don't know,I don't know,I don't know,5,5,Policy-aware reranking filter,1.175
+What is the name of employee 101?,Asha,The name of employee 101 is Asha.,Asha,1,1,Structured retrieval unchanged,0.853
+Does the policy specify the exact number of annual leave days for every employee?,I don't know,I don't know,I don't know,5,5,Policy-aware reranking filter,0.812
+How many employees belong to the HR department in the enterprise database?,1,There are 1 employee in the HR department. This is based on the entry for Ravi (emp_id 102).,There is 1 employee in the HR department.,1,1,Structured retrieval unchanged,1.159
+How many months of parental leave are granted to every employee?,I don't know,I don't know,I don't know,5,5,Policy-aware reranking filter,0.555
+Which leave type is recorded for employee 102?,Annual,The leave type recorded for employee 102 is Annual.,Annual leave is recorded for employee 102.,1,1,Structured retrieval unchanged,0.73
+Can unused annual leave be carried forward?,"Yes, unused annual leave may be carried forward subject to manager approval and company limits.","Yes, unused annual leave may be carried forward subject to manager approval and company limits.",Yes. Unused annual leave may be carried forward subject to manager approval and company limits.,5,5,Policy-aware reranking filter,0.836
+Who reviews parental leave eligibility?,HR reviews eligibility and confirms the approved leave dates.,HR reviews parental leave eligibility.,Human Resources reviews eligibility and confirms the approved leave dates.,5,5,Policy-aware reranking filter,0.901

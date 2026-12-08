@@ -1,0 +1,94 @@
+[
+  {
+    "user_input": "What is the exact maximum number of annual leave days that can be carried forward?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+    ],
+    "response": "I don't know",
+    "reference": "I don't know",
+    "source": "unanswerable"
+  },
+  {
+    "user_input": "What is the name of employee 101?",
+    "retrieved_contexts": [
+      "CSV source: employees.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"name\": \"Asha\",\n    \"department\": \"Engineering\",\n    \"role\": \"Developer\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"name\": \"Ravi\",\n    \"department\": \"HR\",\n    \"role\": \"HR Executive\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"name\": \"Meena\",\n    \"department\": \"Engineering\",\n    \"role\": \"QA Engineer\"\n  }\n]"
+    ],
+    "response": "Asha",
+    "reference": "Asha",
+    "source": "employees.csv"
+  },
+  {
+    "user_input": "Does the policy specify the exact number of annual leave days for every employee?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026"
+    ],
+    "response": "I don't know",
+    "reference": "I don't know",
+    "source": "unanswerable"
+  },
+  {
+    "user_input": "How many employees belong to the HR department in the enterprise database?",
+    "retrieved_contexts": [
+      "SQL table: employees\nColumns: [(0, 'emp_id', 'INTEGER', 0, None, 1), (1, 'name', 'TEXT', 0, None, 0), (2, 'department', 'TEXT', 0, None, 0)]\nRows: [(101, 'Asha', 'Engineering'), (102, 'Ravi', 'HR'), (103, 'Meena', 'Engineering')]"
+    ],
+    "response": "1",
+    "reference": "There is 1 employee in the HR department.",
+    "source": "enterprise.db:employees"
+  },
+  {
+    "user_input": "How many months of parental leave are granted to every employee?",
+    "retrieved_contexts": [
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026"
+    ],
+    "response": "I don't know",
+    "reference": "I don't know",
+    "source": "unanswerable"
+  },
+  {
+    "user_input": "Which leave type is recorded for employee 102?",
+    "retrieved_contexts": [
+      "CSV source: leaves.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"12\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"18\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"8\",\n    \"year\": \"2026\"\n  }\n]"
+    ],
+    "response": "Annual",
+    "reference": "Annual leave is recorded for employee 102.",
+    "source": "leaves.csv"
+  },
+  {
+    "user_input": "Can unused annual leave be carried forward?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+    ],
+    "response": "Yes, unused annual leave may be carried forward subject to manager approval and company limits.",
+    "reference": "Yes. Unused annual leave may be carried forward subject to manager approval and company limits.",
+    "source": "HR-204_Leave_Policy.pdf"
+  },
+  {
+    "user_input": "Who reviews parental leave eligibility?",
+    "retrieved_contexts": [
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence."
+    ],
+    "response": "HR reviews eligibility and confirms the approved leave dates.",
+    "reference": "Human Resources reviews eligibility and confirms the approved leave dates.",
+    "source": "HR-310_Parental_Leave.pdf"
+  }
+]

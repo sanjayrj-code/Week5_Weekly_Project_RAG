@@ -1,0 +1,4 @@
+Variant,Description,Chunk size,Chunk overlap,Retrieval,BM25 weight,Reranker,Faithfulness,Answer relevancy,Context precision,Context recall,Average question seconds,Generation prompt tokens,Generation completion tokens,Generation API cost USD
+A,Vector search without reranking,256,50,vector,,False,0.75,0.8100047709783387,0.9285714284785714,0.84375,1.1172933333333332,7406,307,0.0012951
+B,Hybrid search without reranking,512,75,hybrid,0.5,False,0.7692307692307693,0.6142096121878188,0.583333333275,0.6875,1.0907333333333333,7304,253,0.0012474
+C,Hybrid search with cross-encoder reranking,700,100,hybrid,0.5,True,0.9615384615384616,0.75444894189734,0.93333333324,0.75,1.23043,7864,307,0.0013638

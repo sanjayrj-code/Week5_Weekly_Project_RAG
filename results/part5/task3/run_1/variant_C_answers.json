@@ -1,0 +1,332 @@
+[
+  {
+    "user_input": "How is annual leave entitlement determined?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+    ],
+    "response": "Annual leave entitlement is determined according to employees' grade and employment terms.",
+    "reference": "Employees receive annual leave according to their grade and employment terms.",
+    "source": "HR-204_Leave_Policy.pdf"
+  },
+  {
+    "user_input": "Can unused annual leave be carried forward?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+    ],
+    "response": "Yes, unused annual leave may be carried forward subject to manager approval and company limits.",
+    "reference": "Yes. Unused annual leave may be carried forward subject to manager approval and company limits.",
+    "source": "HR-204_Leave_Policy.pdf"
+  },
+  {
+    "user_input": "Where should employees submit leave requests?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026"
+    ],
+    "response": "Employees should submit leave requests through the HR portal before the planned absence.",
+    "reference": "Employees should submit leave requests through the HR portal.",
+    "source": "HR-204_Leave_Policy.pdf"
+  },
+  {
+    "user_input": "How can eligible employees request parental leave?",
+    "retrieved_contexts": [
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026"
+    ],
+    "response": "Eligible employees may request parental leave through the Human Resources department.",
+    "reference": "Eligible employees may request parental leave through the Human Resources department.",
+    "source": "HR-310_Parental_Leave.pdf"
+  },
+  {
+    "user_input": "Who reviews parental leave eligibility?",
+    "retrieved_contexts": [
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence."
+    ],
+    "response": "HR reviews eligibility and confirms the approved leave dates.",
+    "reference": "Human Resources reviews eligibility and confirms the approved leave dates.",
+    "source": "HR-310_Parental_Leave.pdf"
+  },
+  {
+    "user_input": "When should employees notify their manager about parental leave?",
+    "retrieved_contexts": [
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026"
+    ],
+    "response": "Employees should notify their manager and HR as early as reasonably possible.",
+    "reference": "Employees should notify their manager and HR as early as reasonably possible.",
+    "source": "HR-310_Parental_Leave.pdf"
+  },
+  {
+    "user_input": "What should employees do if their account may be compromised?",
+    "retrieved_contexts": [
+      "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026"
+    ],
+    "response": "Suspected account compromise must be reported to the IT support team promptly.",
+    "reference": "Suspected account compromise must be reported to the IT support team promptly.",
+    "source": "IT-110_Access_Security.pdf"
+  },
+  {
+    "user_input": "What password practices are required by IT-110?",
+    "retrieved_contexts": [
+      "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+    ],
+    "response": "Employees must use strong unique passwords and protect their account credentials.",
+    "reference": "Employees must use strong unique passwords and protect their account credentials.",
+    "source": "IT-110_Access_Security.pdf"
+  },
+  {
+    "user_input": "How is access to company systems granted?",
+    "retrieved_contexts": [
+      "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026"
+    ],
+    "response": "Access to company systems is granted according to job responsibilities.",
+    "reference": "Access to company systems is granted according to job responsibilities.",
+    "source": "IT-110_Access_Security.pdf"
+  },
+  {
+    "user_input": "Which team should receive reports of suspected account compromise?",
+    "retrieved_contexts": [
+      "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026"
+    ],
+    "response": "The IT support team should receive reports of suspected account compromise.",
+    "reference": "The IT support team should be notified promptly.",
+    "source": "IT-110_Access_Security.pdf"
+  },
+  {
+    "user_input": "Does the policy specify the exact number of annual leave days for every employee?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026"
+    ],
+    "response": "I don't know",
+    "reference": "I don't know",
+    "source": "unanswerable"
+  },
+  {
+    "user_input": "What is the exact maximum number of annual leave days that can be carried forward?",
+    "retrieved_contexts": [
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates."
+    ],
+    "response": "I don't know",
+    "reference": "I don't know",
+    "source": "unanswerable"
+  },
+  {
+    "user_input": "How many months of parental leave are granted to every employee?",
+    "retrieved_contexts": [
+      "HR-310 - Parental Leave Policy\nEligible employees may request parental leave through the Human Resources department.\nEmployees should notify their manager and HR as early as reasonably possible.\nHR reviews eligibility and confirms the approved leave dates.",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026"
+    ],
+    "response": "I don't know",
+    "reference": "I don't know",
+    "source": "unanswerable"
+  },
+  {
+    "user_input": "What is the minimum password length required by IT-110?",
+    "retrieved_contexts": [
+      "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "emp_id: 101 | name: Asha | department: Engineering | role: Developer"
+    ],
+    "response": "I don't know",
+    "reference": "I don't know",
+    "source": "unanswerable"
+  },
+  {
+    "user_input": "What is the exact monetary penalty for violating the access security policy?",
+    "retrieved_contexts": [
+      "IT-110 - Access and Security Policy\nEmployees must use strong unique passwords and protect their account credentials.\nAccess to company systems is granted according to job responsibilities.\nSuspected account compromise must be reported to the IT support team promptly.",
+      "emp_id: 102 | leave_type: Annual | balance: 18 | year: 2026",
+      "emp_id: 103 | leave_type: Annual | balance: 8 | year: 2026",
+      "emp_id: 101 | leave_type: Annual | balance: 12 | year: 2026",
+      "HR-204 - Annual Leave Policy\nEmployees receive annual leave according to their grade and employment terms.\nUnused annual leave may be carried forward subject to manager approval and company limits.\nEmployees should submit leave requests through the HR portal before the planned absence."
+    ],
+    "response": "I don't know",
+    "reference": "I don't know",
+    "source": "unanswerable"
+  },
+  {
+    "user_input": "What is the name of employee 101?",
+    "retrieved_contexts": [
+      "CSV source: employees.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"name\": \"Asha\",\n    \"department\": \"Engineering\",\n    \"role\": \"Developer\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"name\": \"Ravi\",\n    \"department\": \"HR\",\n    \"role\": \"HR Executive\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"name\": \"Meena\",\n    \"department\": \"Engineering\",\n    \"role\": \"QA Engineer\"\n  }\n]"
+    ],
+    "response": "Asha",
+    "reference": "Asha",
+    "source": "employees.csv"
+  },
+  {
+    "user_input": "Which department does Ravi work in?",
+    "retrieved_contexts": [
+      "CSV source: employees.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"name\": \"Asha\",\n    \"department\": \"Engineering\",\n    \"role\": \"Developer\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"name\": \"Ravi\",\n    \"department\": \"HR\",\n    \"role\": \"HR Executive\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"name\": \"Meena\",\n    \"department\": \"Engineering\",\n    \"role\": \"QA Engineer\"\n  }\n]"
+    ],
+    "response": "Ravi works in the HR department.",
+    "reference": "Ravi works in the HR department.",
+    "source": "employees.csv"
+  },
+  {
+    "user_input": "What is Meena's job role?",
+    "retrieved_contexts": [
+      "CSV source: employees.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"name\": \"Asha\",\n    \"department\": \"Engineering\",\n    \"role\": \"Developer\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"name\": \"Ravi\",\n    \"department\": \"HR\",\n    \"role\": \"HR Executive\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"name\": \"Meena\",\n    \"department\": \"Engineering\",\n    \"role\": \"QA Engineer\"\n  }\n]"
+    ],
+    "response": "Meena's job role is QA Engineer.",
+    "reference": "Meena is a QA Engineer.",
+    "source": "employees.csv"
+  },
+  {
+    "user_input": "How many employees are listed in Engineering in employees.csv?",
+    "retrieved_contexts": [
+      "CSV source: employees.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"name\": \"Asha\",\n    \"department\": \"Engineering\",\n    \"role\": \"Developer\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"name\": \"Ravi\",\n    \"department\": \"HR\",\n    \"role\": \"HR Executive\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"name\": \"Meena\",\n    \"department\": \"Engineering\",\n    \"role\": \"QA Engineer\"\n  }\n]"
+    ],
+    "response": "There are 2 employees listed in Engineering in employees.csv.",
+    "reference": "There are 2 employees in Engineering: Asha and Meena.",
+    "source": "employees.csv"
+  },
+  {
+    "user_input": "What is employee 102's annual leave balance in 2026?",
+    "retrieved_contexts": [
+      "CSV source: leaves.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"12\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"18\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"8\",\n    \"year\": \"2026\"\n  }\n]"
+    ],
+    "response": "Employee 102's annual leave balance in 2026 is 18.",
+    "reference": "Employee 102 has an annual leave balance of 18 days in 2026.",
+    "source": "leaves.csv"
+  },
+  {
+    "user_input": "What is employee 103's annual leave balance in 2026?",
+    "retrieved_contexts": [
+      "CSV source: leaves.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"12\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"18\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"8\",\n    \"year\": \"2026\"\n  }\n]"
+    ],
+    "response": "Employee 103's annual leave balance in 2026 is 8.",
+    "reference": "Employee 103 has an annual leave balance of 8 days in 2026.",
+    "source": "leaves.csv"
+  },
+  {
+    "user_input": "What is employee 101's annual leave balance in 2026?",
+    "retrieved_contexts": [
+      "CSV source: leaves.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"12\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"18\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"8\",\n    \"year\": \"2026\"\n  }\n]"
+    ],
+    "response": "Employee 101's annual leave balance in 2026 is 12.",
+    "reference": "Employee 101 has an annual leave balance of 12 days in 2026.",
+    "source": "leaves.csv"
+  },
+  {
+    "user_input": "Which leave type is recorded for employee 102?",
+    "retrieved_contexts": [
+      "CSV source: leaves.csv\n[\n  {\n    \"emp_id\": \"101\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"12\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"102\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"18\",\n    \"year\": \"2026\"\n  },\n  {\n    \"emp_id\": \"103\",\n    \"leave_type\": \"Annual\",\n    \"balance\": \"8\",\n    \"year\": \"2026\"\n  }\n]"
+    ],
+    "response": "Annual",
+    "reference": "Annual leave is recorded for employee 102.",
+    "source": "leaves.csv"
+  },
+  {
+    "user_input": "How many employees are recorded in the enterprise database?",
+    "retrieved_contexts": [
+      "SQL table: employees\nColumns: [(0, 'emp_id', 'INTEGER', 0, None, 1), (1, 'name', 'TEXT', 0, None, 0), (2, 'department', 'TEXT', 0, None, 0)]\nRows: [(101, 'Asha', 'Engineering'), (102, 'Ravi', 'HR'), (103, 'Meena', 'Engineering')]"
+    ],
+    "response": "There are 3 employees recorded in the enterprise database.",
+    "reference": "There are 3 employees in the employees table.",
+    "source": "enterprise.db:employees"
+  },
+  {
+    "user_input": "What is employee 101's leave balance in the enterprise database?",
+    "retrieved_contexts": [
+      "SQL table: leaves\nColumns: [(0, 'emp_id', 'INTEGER', 0, None, 0), (1, 'balance', 'INTEGER', 0, None, 0)]\nRows: [(101, 12), (102, 18), (103, 8)]"
+    ],
+    "response": "Employee 101's leave balance is 12.",
+    "reference": "Employee 101 has a leave balance of 12.",
+    "source": "enterprise.db:leaves"
+  },
+  {
+    "user_input": "What is employee 103's leave balance in the enterprise database?",
+    "retrieved_contexts": [
+      "SQL table: leaves\nColumns: [(0, 'emp_id', 'INTEGER', 0, None, 0), (1, 'balance', 'INTEGER', 0, None, 0)]\nRows: [(101, 12), (102, 18), (103, 8)]"
+    ],
+    "response": "Employee 103's leave balance is 8.",
+    "reference": "Employee 103 has a leave balance of 8.",
+    "source": "enterprise.db:leaves"
+  },
+  {
+    "user_input": "What is employee 101's net pay for November 2026?",
+    "retrieved_contexts": [
+      "SQL table: payslips\nColumns: [(0, 'emp_id', 'INTEGER', 0, None, 0), (1, 'month', 'TEXT', 0, None, 0), (2, 'net_pay', 'REAL', 0, None, 0)]\nRows: [(101, '2026-11', 75000.0), (102, '2026-11', 62000.0), (103, '2026-11', 71000.0)]"
+    ],
+    "response": "Employee 101's net pay for November 2026 is 75000.0.",
+    "reference": "Employee 101's net pay for November 2026 is 75000.",
+    "source": "enterprise.db:payslips"
+  },
+  {
+    "user_input": "What is employee 102's net pay for November 2026?",
+    "retrieved_contexts": [
+      "SQL table: payslips\nColumns: [(0, 'emp_id', 'INTEGER', 0, None, 0), (1, 'month', 'TEXT', 0, None, 0), (2, 'net_pay', 'REAL', 0, None, 0)]\nRows: [(101, '2026-11', 75000.0), (102, '2026-11', 62000.0), (103, '2026-11', 71000.0)]"
+    ],
+    "response": "Employee 102's net pay for November 2026 is 62000.0.",
+    "reference": "Employee 102's net pay for November 2026 is 62000.",
+    "source": "enterprise.db:payslips"
+  },
+  {
+    "user_input": "What is employee 103's net pay for November 2026?",
+    "retrieved_contexts": [
+      "SQL table: payslips\nColumns: [(0, 'emp_id', 'INTEGER', 0, None, 0), (1, 'month', 'TEXT', 0, None, 0), (2, 'net_pay', 'REAL', 0, None, 0)]\nRows: [(101, '2026-11', 75000.0), (102, '2026-11', 62000.0), (103, '2026-11', 71000.0)]"
+    ],
+    "response": "Employee 103's net pay for November 2026 is 71000.0.",
+    "reference": "Employee 103's net pay for November 2026 is 71000.",
+    "source": "enterprise.db:payslips"
+  },
+  {
+    "user_input": "How many employees belong to the HR department in the enterprise database?",
+    "retrieved_contexts": [
+      "SQL table: employees\nColumns: [(0, 'emp_id', 'INTEGER', 0, None, 1), (1, 'name', 'TEXT', 0, None, 0), (2, 'department', 'TEXT', 0, None, 0)]\nRows: [(101, 'Asha', 'Engineering'), (102, 'Ravi', 'HR'), (103, 'Meena', 'Engineering')]"
+    ],
+    "response": "1",
+    "reference": "There is 1 employee in the HR department.",
+    "source": "enterprise.db:employees"
+  }
+]

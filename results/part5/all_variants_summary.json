@@ -1,0 +1,101 @@
+{
+  "created_at_utc": "2026-12-08T13:10:11.526837+00:00",
+  "golden_questions": 30,
+  "answer_model": "openai/gpt-4o-mini",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "python_packages": {
+    "ragas": "0.4.4",
+    "langchain-community": "0.4.2",
+    "langchain-chroma": "1.2.0",
+    "langchain-huggingface": "1.3.0",
+    "sentence-transformers": "6.3.0",
+    "rank-bm25": "0.2.2",
+    "openai": "3.65.0",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  },
+  "variants": [
+    {
+      "name": "A",
+      "description": "Vector search without reranking",
+      "chunk_size": 256,
+      "chunk_overlap": 50,
+      "retrieval": "vector",
+      "bm25_weight": null,
+      "reranker": false,
+      "questions_evaluated": 30,
+      "metrics": {
+        "faithfulness": 0.75,
+        "answer_relevancy": 0.8100047709783387,
+        "context_precision_with_reference": 0.9285714284785714,
+        "context_recall": 0.84375
+      },
+      "average_question_seconds": 1.1172933333333332,
+      "total_generation_seconds": 33.5188,
+      "ragas_evaluation_seconds": 296.6325223001186,
+      "generation_prompt_tokens": 7406,
+      "generation_completion_tokens": 307,
+      "generation_total_tokens": 7713,
+      "generation_api_cost_usd": 0.0012951,
+      "answers_file": "variant_A_answers.json",
+      "timings_file": "variant_A_timings.json",
+      "metrics_file": "variant_A_metrics.csv"
+    },
+    {
+      "name": "B",
+      "description": "Hybrid search without reranking",
+      "chunk_size": 512,
+      "chunk_overlap": 75,
+      "retrieval": "hybrid",
+      "bm25_weight": 0.5,
+      "reranker": false,
+      "questions_evaluated": 30,
+      "metrics": {
+        "faithfulness": 0.7692307692307693,
+        "answer_relevancy": 0.6142096121878188,
+        "context_precision_with_reference": 0.583333333275,
+        "context_recall": 0.6875
+      },
+      "average_question_seconds": 1.0907333333333333,
+      "total_generation_seconds": 32.722,
+      "ragas_evaluation_seconds": 315.685786300106,
+      "generation_prompt_tokens": 7304,
+      "generation_completion_tokens": 253,
+      "generation_total_tokens": 7557,
+      "generation_api_cost_usd": 0.0012474,
+      "answers_file": "variant_B_answers.json",
+      "timings_file": "variant_B_timings.json",
+      "metrics_file": "variant_B_metrics.csv"
+    },
+    {
+      "name": "C",
+      "description": "Hybrid search with cross-encoder reranking",
+      "chunk_size": 700,
+      "chunk_overlap": 100,
+      "retrieval": "hybrid",
+      "bm25_weight": 0.5,
+      "reranker": true,
+      "questions_evaluated": 30,
+      "metrics": {
+        "faithfulness": 0.9615384615384616,
+        "answer_relevancy": 0.75444894189734,
+        "context_precision_with_reference": 0.93333333324,
+        "context_recall": 0.75
+      },
+      "average_question_seconds": 1.23043,
+      "total_generation_seconds": 36.9129,
+      "ragas_evaluation_seconds": 294.4009166001342,
+      "generation_prompt_tokens": 7864,
+      "generation_completion_tokens": 307,
+      "generation_total_tokens": 8171,
+      "generation_api_cost_usd": 0.0013638,
+      "answers_file": "variant_C_answers.json",
+      "timings_file": "variant_C_timings.json",
+      "metrics_file": "variant_C_metrics.csv"
+    }
+  ],
+  "comparison_csv": "variant_comparison.csv",
+  "comparison_chart": "variant_comparison.png",
+  "cost_note": "Generation API cost is recorded only when returned by the provider. RAGAS evaluator API costs are not included. A missing cost value means the provider did not return one."
+}

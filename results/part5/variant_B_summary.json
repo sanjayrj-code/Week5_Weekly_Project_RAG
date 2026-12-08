@@ -1,0 +1,26 @@
+{
+  "name": "B",
+  "description": "Hybrid search without reranking",
+  "chunk_size": 512,
+  "chunk_overlap": 75,
+  "retrieval": "hybrid",
+  "bm25_weight": 0.5,
+  "reranker": false,
+  "questions_evaluated": 30,
+  "metrics": {
+    "faithfulness": 0.7692307692307693,
+    "answer_relevancy": 0.6142096121878188,
+    "context_precision_with_reference": 0.583333333275,
+    "context_recall": 0.6875
+  },
+  "average_question_seconds": 1.0907333333333333,
+  "total_generation_seconds": 32.722,
+  "ragas_evaluation_seconds": 315.685786300106,
+  "generation_prompt_tokens": 7304,
+  "generation_completion_tokens": 253,
+  "generation_total_tokens": 7557,
+  "generation_api_cost_usd": 0.0012474,
+  "answers_file": "variant_B_answers.json",
+  "timings_file": "variant_B_timings.json",
+  "metrics_file": "variant_B_metrics.csv"
+}

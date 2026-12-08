@@ -1,0 +1,22 @@
+{
+  "questions": 8,
+  "model": "openai/gpt-4o-mini",
+  "baseline_metrics": {
+    "faithfulness": 0.6429,
+    "answer_relevancy": 0.2593,
+    "context_precision": 0.7143,
+    "context_recall": 0.4167
+  },
+  "improved_metrics": {
+    "faithfulness": null,
+    "answer_relevancy": 0.4619,
+    "context_precision": 0.5,
+    "context_recall": 0.25
+  },
+  "remaining_limitations": [
+    "Seven original Variant C questions had no RAGAS scores.",
+    "SQL and CSV retrieval was kept unchanged.",
+    "The policy filter is a targeted experiment, not a universal rule.",
+    "RAGAS scores require manual verification against references."
+  ]
+}
