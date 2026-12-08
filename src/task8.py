@@ -1,4 +1,4 @@
-﻿"""Task 8: End-to-end RAG evaluation using RAGAS."""
+"""Task 8: End-to-end RAG evaluation using RAGAS."""
 
 import argparse
 import csv
@@ -205,6 +205,7 @@ ANSWER:
             },
         ],
         temperature=0,
+        max_tokens=1024,
     )
 
     return response.choices[0].message.content.strip()
